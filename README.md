@@ -1,6 +1,7 @@
 # My Portfolio — Next.js 16 + TypeScript
 
 A modern portfolio and personal brand website built with Next.js, TypeScript, Tailwind CSS, Prisma, and PostgreSQL. It includes a polished marketing homepage, project showcases, case study pages, admin dashboard, and an AI-powered portfolio assistant.
+Deployed on Vercel
 
 ## Overview
 
