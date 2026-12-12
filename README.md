@@ -1,247 +1,122 @@
-# My Portfolio — Next.js 16 + TypeScript
+# Frunco Ruiz Portfolio
 
-A modern portfolio and personal brand website built with Next.js, TypeScript, Tailwind CSS, Prisma, and PostgreSQL. It includes a polished marketing homepage, project showcases, case study pages, admin dashboard, and an AI-powered portfolio assistant.
-Deployed on Vercel
+A full-stack portfolio and content platform built with Next.js, React, TypeScript, Prisma, and PostgreSQL. It combines project case studies, portfolio management, authentication, and an AI assistant in one responsive application.
+
+**Live site:** https://my-portfolio-seven-one.vercel.app/
 
 ## Overview
 
-This project is designed to serve as a professional portfolio platform for showcasing:
-
-- work experience and skills
-- featured projects and case studies
-- AI-assisted portfolio interaction
-- admin-managed content updates
-- production-ready deployment configuration
-
-## Technical Stack
-
-- Next.js 16
-- React 19
-- TypeScript
-- Tailwind CSS
-- Prisma ORM
-- PostgreSQL / Neon
-- NextAuth / Auth.js
-- Docker support
+The application presents professional experience, skills, services, and project case studies while providing an authenticated admin dashboard for managing portfolio content.
 
 ## Features
 
-- Responsive portfolio landing page
-- Premium hero section and product-style presentation
-- Project showcase pages and case study detail views
-- Light and dark mode support
-- Admin authentication and content management
-- Skills, projects, profile, and experience management
-- AI portfolio assistant with chat experience
-- PostgreSQL-backed data layer
-- Deployment-ready Docker configuration
+- Responsive portfolio and project case-study pages
+- Light and dark themes
+- Admin authentication and protected content management
+- Profile, project, skill, and experience administration
+- AI-powered portfolio chat
+- PostgreSQL data storage through Prisma
+- SEO metadata, sitemap, robots configuration, and structured data
+- Docker deployment support
 
-## Project Structure
+## Technology
 
-```text
-.
-├── app/                  # App router pages and API routes
-├── components/           # Reusable UI components
-├── lib/                  # Shared utilities and helpers
-├── prisma/               # Prisma schema and seed data
-├── public/               # Static assets
-├── scripts/              # Utility scripts
-├── .env.example          # Environment variable template
-├── Dockerfile            # Docker image definition
-├── docker-compose.yml    # Local container setup
-├── DEPLOYMENT.md         # Deployment notes
-├── package.json          # Scripts and dependency configuration
-├── next.config.ts        # Next.js configuration
-├── tsconfig.json         # TypeScript config
-└── README.md             # Project documentation
-```
+| Area | Stack |
+| --- | --- |
+| Application | Next.js 16, React 19, TypeScript |
+| Styling | Tailwind CSS 4, Framer Motion |
+| Database | PostgreSQL, Prisma ORM |
+| Authentication | NextAuth / Auth.js, bcrypt |
+| AI | OpenAI-compatible APIs, OpenRouter |
+| Deployment | Vercel, Docker |
 
-## Prerequisites
+## Getting Started
 
-Before you begin, make sure you have:
+### Requirements
 
-- Node.js 20+
-- npm 10+
-- A PostgreSQL-compatible database (local or hosted, such as Neon, Supabase, Railway, or a managed Postgres service)
-- A valid AI provider key if you want the chatbot enabled
+- Node.js 20 or newer
+- npm
+- PostgreSQL database
+- OpenAI or OpenRouter API key for AI chat
 
-## Quick Start
-
-### 1) Install dependencies
+### Installation
 
 ```bash
 npm install
 ```
 
-### 2) Configure environment variables
-
-Copy the example environment file and update it with your own values:
-
-```bash
-cp .env.example .env
-```
-
-At minimum, set:
+Create a `.env` file:
 
 ```env
 DATABASE_URL="postgresql://user:password@host:5432/database?sslmode=require"
 DIRECT_URL="postgresql://user:password@host:5432/database?sslmode=require"
-AUTH_SECRET="your-long-random-secret"
-ADMIN_EMAIL="admin@portfolio.dev"
-ADMIN_PASSWORD="change-this-password"
-OPENROUTER_API_KEY="your-api-key"
-OPENROUTER_MODEL="openrouter/free"
+AUTH_SECRET="replace-with-a-long-random-secret"
+
+ADMIN_NAME="Portfolio Admin"
+ADMIN_EMAIL="admin@example.com"
+ADMIN_PASSWORD="replace-with-at-least-12-characters"
+
 NEXT_PUBLIC_SITE_URL="http://localhost:3000"
+NEXT_PUBLIC_SITE_NAME="Frunco Ruiz Portfolio"
+NEXT_PUBLIC_SITE_TITLE="Frunco Ruiz | Full-stack developer & AI product builder"
+NEXT_PUBLIC_SITE_DESCRIPTION="Full-stack developer and AI product builder."
+
+NEXT_PUBLIC_GITHUB_URL="https://github.com/your-username"
+NEXT_PUBLIC_LINKEDIN_URL="https://linkedin.com/in/your-profile"
+
+OPENAI_API_KEY="your-api-key"
+OPENAI_MODEL="gpt-4o-mini"
+# Alternatively:
+# OPENROUTER_API_KEY="your-api-key"
+# OPENROUTER_MODEL="openrouter/free"
 ```
 
-Important:
-
-- Do not commit `.env` to version control
-- Use secure values in production
-- Keep secrets in your hosting provider's secret manager whenever possible
-
-### 3) Generate Prisma client and initialize the database
+Initialize the database and start the development server:
 
 ```bash
 npm run db:generate
-npm run db:push
-```
-
-If you want the seeded portfolio data:
-
-```bash
-npm run db:seed
-```
-
-Or run the combined setup:
-
-```bash
 npm run db:setup
-```
-
-### 4) Start the development server
-
-```bash
 npm run dev
 ```
 
-Then open:
+Open `http://localhost:3000`. The admin dashboard is available at `/admin/login`.
+
+## Available Commands
+
+```bash
+npm run dev          # Start the development server
+npm run build        # Generate Prisma and create a production build
+npm run start        # Run the production server
+npm run lint         # Run ESLint
+npm run typecheck    # Run the TypeScript compiler
+npm run db:generate  # Generate the Prisma client
+npm run db:push      # Synchronize the database schema
+npm run db:seed      # Seed portfolio and admin data
+npm run db:setup     # Push schema and seed data
+npm run db:studio    # Open Prisma Studio
+```
+
+## Project Structure
 
 ```text
-http://localhost:3000
+app/        Pages, layouts, API routes, and metadata
+components/ Portfolio UI and admin components
+lib/        Authentication, database, and application utilities
+prisma/     Schema and seed data
+public/     Static assets
+scripts/    Database and deployment utilities
 ```
 
-## Build for Production
-
-To validate the app before deployment:
-
-```bash
-npm run typecheck
-npm run build
-```
-
-Then run the production server:
-
-```bash
-npm run start
-```
-
-If you want to inspect the app with a production build locally, use:
-
-```bash
-npm run build
-npm run start
-```
-
-## Admin Access
-
-Once the application is running, access the admin dashboard at:
-
-```text
-/admin/login
-```
-
-Use the credentials from your `.env` file:
-
-- `ADMIN_EMAIL`
-- `ADMIN_PASSWORD`
-
-## Deployment
-
-### Option 1: Vercel + Neon
-
-This project is well suited for a modern deployment flow with:
-
-- Vercel for the Next.js app
-- Neon or another managed PostgreSQL service for the database
-
-Recommended steps:
-
-1. Push the repository to GitHub
-2. Import the project into Vercel
-3. Add all required environment variables in the Vercel dashboard
-4. Connect a PostgreSQL database and set `DATABASE_URL` and `DIRECT_URL`
-5. Set `AUTH_SECRET`, `ADMIN_PASSWORD`, and `OPENROUTER_API_KEY`
-6. Deploy the project
-
-### Option 2: Docker
-
-A Docker setup is included for containerized deployment.
-
-Build and run locally:
+## Docker
 
 ```bash
 docker compose up --build -d
 ```
 
-For production hosting, deploy the same container to a VPS, Docker-capable host, or a cloud runtime that supports persistent storage.
-
-### Option 3: Render / Railway / VPS
-
-The app can also be deployed to managed hosting providers that support:
-
-- Node.js app runtime
-- PostgreSQL database
-- environment variables / secrets
-- persistent filesystem if needed
-
-Before production launch:
-
-- rotate `AUTH_SECRET`
-- update admin credentials
-- configure real site URLs
-- confirm AI API keys are valid
-- verify the health endpoint and admin login flow
+Configure all required environment variables before starting the container. See `DEPLOYMENT.md` for production considerations.
 
 ## Health Check
 
-The project includes a health check endpoint for deployment verification.
-
 ```text
-/api/health
+GET /api/health
 ```
-
-## Useful Commands
-
-```bash
-npm run dev
-npm run build
-npm run start
-npm run lint
-npm run typecheck
-npm run db:generate
-npm run db:push
-npm run db:seed
-npm run db:setup
-npm run db:studio
-```
-
-## Notes
-
-- This portfolio is built as a production-ready personal platform rather than a generic template.
-- The app is optimized for easy customization of personal brand content, portfolio items, and admin-managed sections.
-- Use environment variables and secret storage for all production credentials.
-
-## License
-
-This project is private and intended for personal portfolio use unless otherwise specified.
