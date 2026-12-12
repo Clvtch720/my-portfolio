@@ -1,4 +1,4 @@
-# Frunco Ruiz Portfolio
+# My Portfolio
 
 A full-stack portfolio and content platform built with Next.js, React, TypeScript, Prisma, and PostgreSQL. It combines project case studies, portfolio management, authentication, and an AI assistant in one responsive application.
 
