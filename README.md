@@ -57,8 +57,8 @@ ADMIN_EMAIL="admin@example.com"
 ADMIN_PASSWORD="replace-with-at-least-12-characters"
 
 NEXT_PUBLIC_SITE_URL="http://localhost:3000"
-NEXT_PUBLIC_SITE_NAME="Frunco Ruiz Portfolio"
-NEXT_PUBLIC_SITE_TITLE="Frunco Ruiz | Full-stack developer & AI product builder"
+NEXT_PUBLIC_SITE_NAME="Omar Hassan Portfolio"
+NEXT_PUBLIC_SITE_TITLE="Omar Hassan | Full-stack developer & AI product builder"
 NEXT_PUBLIC_SITE_DESCRIPTION="Full-stack developer and AI product builder."
 
 NEXT_PUBLIC_GITHUB_URL="https://github.com/your-username"

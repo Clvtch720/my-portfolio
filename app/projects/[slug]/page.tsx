@@ -92,7 +92,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const canonical = absoluteUrl(`/projects/${project.slug}`);
   const image = project.imageUrl
     ? { url: project.imageUrl, alt: `${project.title} project preview` }
-    : { url: "/og-image.png", alt: "Frunco Ruiz portfolio" };
+    : { url: "/og-image.png", alt: "Omar Hassan portfolio" };
 
   return {
     title: project.title,
