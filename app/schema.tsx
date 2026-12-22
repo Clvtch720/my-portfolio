@@ -11,7 +11,7 @@ type PersonSchemaProps = {
 };
 
 export function PersonSchema({
-  name = "Frunco Ruiz",
+  name = "Omar Hassan",
   jobTitle = "Full-stack developer & AI product builder",
   description = siteConfig.description,
   website,

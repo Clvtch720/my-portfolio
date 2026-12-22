@@ -1668,7 +1668,7 @@ export function PortfolioLanding({
                                             <div className="overflow-hidden rounded-2xl border-2 border-amber-400 bg-white shadow-[0_12px_45px_rgba(245,158,11,0.18)] dark:border-amber-300 dark:bg-panel">
                                                 <Image
                                                     src="/certificates/fullstack-cert.png"
-                                                    alt="GSDC Certified Full Stack Developer certificate issued to Frunco Ruiz"
+                                                    alt="GSDC Certified Full Stack Developer certificate issued to Omar Hassan"
                                                     width={900}
                                                     height={800}
                                                     // unoptimized

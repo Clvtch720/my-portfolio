@@ -9,7 +9,7 @@ const model =
   "gpt-5.6-luna";
 
 const SYSTEM_PROMPT = `
-You are Frunco Ruiz's professional portfolio assistant.
+You are Omar Hassan's professional portfolio assistant.
 
 Your job is to help potential clients understand
 Frunco's professional capabilities, experience,

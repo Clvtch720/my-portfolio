@@ -1052,7 +1052,7 @@ export function AdminDashboard({
                             `}
                         >
                             <span>
-                                © 2026 Frunco Ruiz.
+                                © 2026 Omar Hassan.
                                 All rights reserved.
                             </span>
 

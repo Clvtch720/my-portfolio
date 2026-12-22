@@ -77,7 +77,7 @@ async function main() {
         },
 
         update: {
-            name: "Frunco Ruiz",
+            name: "Omar Hassan",
 
             title:
                 "Full-stack developer & AI product builder",
@@ -104,7 +104,7 @@ async function main() {
         create: {
             id: 1,
 
-            name: "Frunco Ruiz",
+            name: "Omar Hassan",
 
             title:
                 "Full-stack developer & AI product builder",
