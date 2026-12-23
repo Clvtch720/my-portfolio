@@ -321,8 +321,14 @@ function formatProfile(
     `Availability: ${clean(
       profile.availability,
     )}`,
+
+    `Website: ${clean(profile.website)}`,
+
+    `GitHub: ${clean(profile.github)}`,
+
+    `LinkedIn: ${clean(profile.linkedin)}`,
   ]
-    .filter(Boolean)
+    .filter((line) => !line.endsWith(': '))
     .join('\n');
 }
 
@@ -399,6 +405,30 @@ function formatProjects(
             project.description,
           )}`,
 
+          project.challenge
+            ? `Challenge: ${clean(project.challenge)}`
+            : '',
+
+          project.solution
+            ? `Solution: ${clean(project.solution)}`
+            : '',
+
+          project.architecture
+            ? `Architecture: ${clean(project.architecture)}`
+            : '',
+
+          project.role
+            ? `Role: ${clean(project.role)}`
+            : '',
+
+          project.impact
+            ? `Impact: ${clean(project.impact)}`
+            : '',
+
+          project.category
+            ? `Category: ${clean(project.category)}`
+            : '',
+
           tags.length > 0
             ? `Technologies/Tags: ${tags.join(
                 ', ',
@@ -463,6 +493,18 @@ function formatExperience(
           `Description: ${clean(
             experience.description,
           )}`,
+
+          clean(experience.location)
+            ? `Location: ${clean(experience.location)}`
+            : '',
+
+          clean(experience.technologies)
+            ? `Technologies: ${clean(experience.technologies)}`
+            : '',
+
+          experience.current
+            ? 'Current: Yes'
+            : 'Current: No',
         ]
           .filter(Boolean)
           .join('\n'),
@@ -473,16 +515,6 @@ function formatExperience(
 /* ============================================================
    EDUCATION & SITE CAPABILITIES
 ============================================================ */
-
-function formatEducation(): string {
-  return [
-    '## EDUCATION',
-    'Institution: Vietnam National University, Hanoi',
-    "Degree: Bachelor's degree",
-    'Field: Computer Science',
-    'Continuous learning: advanced AI workflows, agent orchestration, system design and distributed applications.',
-  ].join('\n');
-}
 
 function formatCapabilities(): string {
   return [
@@ -535,8 +567,6 @@ function buildGeneralKnowledge(
     formatExperience(
       experiences.slice(0, 5),
     ),
-
-    formatEducation(),
 
     formatCapabilities(),
   ]
@@ -607,7 +637,7 @@ export async function getPortfolioKnowledge(
       intent,
       knowledge: [
         formatProfile(profile),
-        formatEducation(),
+        '## EDUCATION\nNo education or certification details are currently listed in the portfolio data.',
       ]
         .filter(Boolean)
         .join('\n\n'),
