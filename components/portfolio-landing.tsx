@@ -920,7 +920,7 @@ export function PortfolioLanding({
                                         </button>
 
                                         <a
-                                            href="/documents/Frunco_Ruiz_Resume.docx"
+                                            href="/documents/Resume.docx"
                                             target="_blank"
                                             rel="noreferrer"
                                             className={`inline-flex w-full items-center justify-center gap-2 rounded-full border px-5 py-3.5 text-sm font-semibold transition hover:-translate-y-0.5 sm:w-auto ${secondaryButton}`}
