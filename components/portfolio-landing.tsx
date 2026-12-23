@@ -2427,7 +2427,7 @@ export function PortfolioLanding({
                                     </div>
 
                                     <m.a
-                                        href={profile.email ? `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}&su=${encodeURIComponent("Portfolio Inquiry")}&body=${encodeURIComponent("Hello Frunco,\\n\\nI would like to discuss a project opportunity.")}` : "#contact"}
+                                        href={profile.email ? `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}&su=${encodeURIComponent("Portfolio Inquiry")}&body=${encodeURIComponent("Hello Omar,\\n\\nI would like to discuss a project opportunity.")}` : "#contact"}
                                         whileHover={{
                                             y: -2,
                                             scale: 1.01,
@@ -2569,7 +2569,7 @@ export function PortfolioLanding({
                         <div className="relative flex flex-col gap-3">
                             {profile.email && (
                                 <a
-                                    href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}&su=${encodeURIComponent("Portfolio Inquiry")}&body=${encodeURIComponent("Hello Frunco,\\n\\nI would like to discuss a project opportunity.")}`}
+                                    href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(profile.email)}&su=${encodeURIComponent("Portfolio Inquiry")}&body=${encodeURIComponent("Hello Omar,\\n\\nI would like to discuss a project opportunity.")}`}
                                     target="_blank" rel="noopener noreferrer" aria-label="Open Gmail compose"
                                     title="Gmail"
                                     className="group flex h-14 w-14 items-center overflow-hidden rounded-full border border-white/20 bg-white/90 px-3 text-foreground shadow-[0_12px_35px_rgba(15,23,42,0.22)] backdrop-blur-xl transition-all duration-300 hover:w-44 hover:-translate-y-0.5 hover:border-red-300/70 hover:bg-white hover:shadow-[0_16px_40px_rgba(239,68,68,0.22)] focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-slate-950"
