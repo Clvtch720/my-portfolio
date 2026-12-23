@@ -442,7 +442,7 @@ export function AdminDashboard({
 
                             <div className="min-w-0">
                                 <p className="truncate text-sm font-bold tracking-wide">
-                                    FLUNCO RUIZ
+                                    Omar Hassan
                                 </p>
 
                                 <p
